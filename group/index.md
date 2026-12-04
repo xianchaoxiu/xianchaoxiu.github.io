@@ -14,24 +14,22 @@ share: false
 
 
 ### Master's Students
-* Zishu Zhang (2027.09-) <br>
-* Muping Sun (2027.09-) <br>
-* Bingwen Zhang (2026.09-) <br>
-* Yewen Hu (2026.09-) <br>
-* Li Xu (2025.09-) <br>
-* Pengfei Zhang (2025.09-) <br>
-* Jianhao Li (2024.09-) <br>
-* Long Chen (2024.09-) <br>
-* Chenyi Huang (2023.09-2026.06) <br>
-* Anning Yang (2022.09-2025.06) <br>
-* Fuchao Yu (2021.09-2024.06) <br>
+* 张丙文 (2026.09-) <br>
+* 胡叶文 (2026.09-) <br>
+* 徐力 (2025.09-) <br>
+* 张鹏飞 (2025.09-) <br>
+* 李建豪 (2024.09-) <br>
+* 陈龙 (2024.09-) <br>
+* 黄晨毅 (2023.09-2026.06) <br>
+* 杨安宁 (2022.09-2025.06) <br>
+* 于福超 (2021.09-2024.06) <br>
 
 
 ### Cooperant Students
-* Chong Shen (2024.09-) <br>
-* Changhua He (2024.09-) <br>
-* Shenghao Sun (2023.09-2026.06) <br>
-* Shiqi Fei (2023.09-2026.06) <br>
+* 沈翀 (2024.09-) <br>
+* 何昶桦 (2024.09-) <br>
+* 孙圣豪 (2023.09-2026.06) <br>
+* 费士祺 (2023.09-2026.06) <br>
 
 
 
