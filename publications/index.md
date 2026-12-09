@@ -11,9 +11,9 @@ share: false
 
 ### Review Papers
 
-* <b>X. Xiu</b>, C. Shen, Y. Zhu, W. Liu, A Survey of Large Language Models for Vehicle Routing Problems (in Chinese), Control Theory and Applications, 2026
-
 * <b>X. Xiu</b>, C. He, W. Qu, J. Sun, A Survey of Deep Unfolding Methods for Image Compressive Sensing (in Chinese), Operations Research Transactions, 2026 
+
+* <b>X. Xiu</b>, C. Shen, Y. Zhu, W. Liu, <a href="https://doi.org/10.7641/CTA.2026.60373" class="textlink" target="_blank">A Survey of Large Language Models for Vehicle Routing Problems (in Chinese)</a>, Control Theory and Applications, 2026
 
 
 ### Selected Journals
