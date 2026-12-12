@@ -20,8 +20,6 @@ share: false
 
 #### 2027
 
-* <b>X. Xiu</b>, S. Sun, L. Li, J. Tao, Heaviside Low-Rank Support Matrix Machine, Journal of the Operations Research Society of China, 2027 <a href="https://github.com/xianchaoxiu/HL-SMM" class="textlink" target="_blank" style="color: red;">[Code]</a>
-
 * J. Liu, X. Ju, <b>X. Xiu</b>, W. Liu, <a href="https://doi.org/10.1016/j.patcog.2026.114687" class="textlink" target="_blank">Bi-Level Unsupervised Feature Selection with L2,0-Norm</a>, Pattern Recognition, 181: 114687, 2027  <a href="https://github.com/xianchaoxiu/BLUFS" class="textlink" target="_blank" style="color: red;">[Code]</a>
 
 #### 2026
@@ -34,13 +32,9 @@ share: false
 
 * J. Liu, J. Jin, <b>X. Xiu</b>, J. Zhang, W. Liu, <a href="https://doi.org/10.1016/j.patcog.2025.112496" class="textlink" target="_blank">STAR-Net: An Interpretable Model-Aided Network for Remote Sensing Image Denoising</a>, Pattern Recognition, 172: 112496, 2026 <a href="https://github.com/xianchaoxiu/STAR-Net" class="textlink" target="_blank" style="color: red;">[Code]</a>
 
-* X. Li, C. Huang, A. Yang, <b>X. Xiu</b>, <a href="https://doi.org/10.1016/j.knosys.2026.116924" class="textlink" target="_blank">Enhancing Unsupervised Feature Selection via Double Sparsity Constrained Optimization</a>, Knowledge-Based Systems, 352: 116924, 2026 <a href="https://github.com/xianchaoxiu/DSCOFS" class="textlink" target="_blank" style="color: red;">[Code]</a>
-
 #### 2025
 
 * <b>X. Xiu</b>, C. Huang, P. Shang, W. Liu, <a href="https://doi.org/10.1109/TIP.2025.3620667" class="textlink" target="_blank">Bi-Sparse Unsupervised Feature Selection</a>, IEEE Transactions on Image Processing, 34: 7407-7421, 2025  <a href="https://github.com/xianchaoxiu/BSUFS" class="textlink" target="_blank" style="color: red;">[Code]</a>
-
-* J. Liu, M. Feng, <b>X. Xiu</b>, X. Zeng, J. Zhang, <a href="https://doi.org/10.1109/TIM.2025.3553235" class="textlink" target="_blank">Tensor Low-Rank Approximation via Plug-and-Play Priors for Anomaly Detection in Remote Sensing Images</a>, IEEE Transactions on Instrumentation and Measurement, 74: 5503014, 2025  <a href="https://github.com/xianchaoxiu/PnP-TLRA" class="textlink" target="_blank" style="color: red;">[Code]</a>
 
 * H. Chen, L. Liu, <b>X. Xiu</b>, W. Liu, <a href="https://doi.org/10.1109/JSTARS.2025.3602505" class="textlink" target="_blank">Adaptive Multiorder Graph Regularized NMF With Dual Sparsity for Hyperspectral Unmixing</a>, IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, 18: 22121-22136, 2025 <a href="https://github.com/xianchaoxiu/MOGNMF" class="textlink" target="_blank" style="color: red;">[Code]</a>
 
@@ -48,8 +42,6 @@ share: false
 #### 2024
 
 * <b>X. Xiu</b>, L. Pan, Y. Yang, W. Liu, <a href="https://doi.org/10.1109/TNNLS.2022.3201881" class="textlink" target="_blank">Efficient and Fast Joint Sparse Constrained Canonical Correlation Analysis for Fault Detection</a>, IEEE Transactions on Neural Networks and Learning Systems, 35(3): 4153-4163, 2024 <a href="https://github.com/xianchaoxiu/JSCCCA" class="textlink" target="_blank" style="color: red;">[Code]</a>
-
-* <b>X. Xiu</b>, Y. Zhang, Y. Guo, X. Liu, Y. Yang, <a href="https://doi.org/10.1109/TIM.2024.3375402" class="textlink" target="_blank">A New End-to-End Monitoring Framework for Nonlinear Dynamic Processes With Unknown Noise Statistics</a>, IEEE Transactions on Instrumentation and Measurement, 73: 3513710, 2024  <a href="https://github.com/xianchaoxiu/DRNN" class="textlink" target="_blank" style="color: red;">[Code]</a>
 
 * J. Liu, M. Feng, <b>X. Xiu</b>, W. Liu, <a href="https://doi.org/10.1016/j.patcog.2024.110512" class="textlink" target="_blank">Towards Robust and Sparse Linear Discriminant Analysis for Image Classification</a>, Pattern Recognition, 153: 110512, 2024  <a href="https://github.com/EMXlight/RSLDAplus" class="textlink" target="_blank" style="color: red;">[Code]</a>
 
@@ -59,8 +51,6 @@ share: false
 * <b>X. Xiu</b>, Z. Miao, W. Liu, <a href="https://doi.org/10.1109/TII.2022.3180070" class="textlink" target="_blank">A Sparsity-Aware Fault Diagnosis Framework Focusing on Accurate Isolation</a>, IEEE Transactions on Industrial Informatics, 19(2): 1356-1365, 2023 
 
 * <b>X. Xiu</b>, Z. Miao, Y. Yang, W. Liu, <a href="https://doi.org/10.1109/TII.2021.3121770" class="textlink" target="_blank">Deep Canonical Correlation Analysis Using Sparsity-Constrained Optimization for Nonlinear Process Monitoring</a>, IEEE Transactions on Industrial Informatics, 18(10): 6690-6699, 2022
-
-* <b>X. Xiu</b>, J. Fan, Y. Yang, W. Liu, <a href="https://doi.org/10.1109/TIM.2021.3067218" class="textlink" target="_blank">Fault Detection Using Structured Joint Sparse Nonnegative Matrix Factorization</a>, IEEE Transactions on Instrumentation and Measurement, 70: 3513011, 2021 
 
 * <b>X. Xiu</b>, Y. Yang, L. Kong, W. Liu, <a href="https://doi.org/10.1109/TCSII.2020.2988054" class="textlink" target="_blank">Data-Driven Process Monitoring Using Structured Joint Sparse Canonical Correlation Analysis</a>, IEEE Transactions on Circuits and Systems II: Express Briefs, 68(1): 361-365, 2021 
 
