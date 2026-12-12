@@ -29,6 +29,11 @@ share: false
 * <a href="https://xianchaoxiu.github.io/chinese/book/OPT/" class="textlink" target="_blank"> 修贤超, 黎曼流形稀疏优化, 哈尔滨工业大学出版社, 2026 </a> <br>
 
 
+### 科研项目
+* 国家自然科学基金面上项目, 2024.01-2027.12, 主持 <br>
+* 国家自然科学基金青年项目, 2021.01-2023.12, 主持 <br>
+
+
 ### 社会兼职
 * 上海市运筹学会青年委员 <br>
 * CAA 具身智能专业委员会委员 <br>
