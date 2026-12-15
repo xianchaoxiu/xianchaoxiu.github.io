@@ -17,10 +17,10 @@ share: false
   - 第 5 章 &nbsp;  博弈论 <span style="color:#ff0000">(已完成)</span><br><br>
 
 * 第二部分 &nbsp; 最优化篇 <br>
-  - 第 6 章 &nbsp;  最优化基础 <br>
-  - 第 7 章 &nbsp;  无约束优化算法 <br>
-  - 第 8 章 &nbsp;  约束优化算法 <br>
-  - 第 9 章 &nbsp;  复合优化算法<br><br>
+  - 第 6 章 &nbsp;  最优化基础 <span style="color:#ff0000">(已完成)</span><br>
+  - 第 7 章 &nbsp;  无约束优化算法 <span style="color:#ff0000">(已完成)</span><br>
+  - 第 8 章 &nbsp;  约束优化算法 <span style="color:#ff0000">(已完成)</span><br>
+  - 第 9 章 &nbsp;  复合优化算法 <span style="color:#ff0000">(已完成)</span><br><br>
   
 * 第三部分 &nbsp; 机器学习篇 <br>
   - 第 10 章 &nbsp;  机器学习基础 <br>
