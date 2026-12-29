@@ -17,3 +17,7 @@ share: false
 * 第 6 章 &nbsp;  具身智能学习与进化 <br>
 * 第 7 章 &nbsp;  具身智能虚拟仿真实践 <br>
 * 第 8 章 &nbsp;  具身智能典型应用案例 <br>
+
+### 反馈
+* <a href="../EAI/具身智能导论.pdf" class="textlink" target="_blank"> 作者版本 (详细目录) </a> <br>
+* <a href="https://item.jd.com/15474336.html" class="textlink" target="_blank"> 京东 https://item.jd.com/15474336.html </a>  <br>
