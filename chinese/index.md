@@ -26,6 +26,7 @@ share: false
 * <a href="https://xianchaoxiu.github.io/chinese/book/AIOPT/" class="textlink" target="_blank"> 人工智能驱动的最优化, 2028  </a> <br>
 * <a href="https://xianchaoxiu.github.io/chinese/book/ORML/" class="textlink" target="_blank"> 运筹优化与机器学习, 清华大学出版社, 2027  </a> <br>
 * <a href="https://xianchaoxiu.github.io/chinese/book/VLA/" class="textlink" target="_blank"> 具身智能大模型, 清华大学出版社, 2027  </a> <br>
+* <a href="https://xianchaoxiu.github.io/chinese/book/EAI/" class="textlink" target="_blank"> 具身智能导论, 机械工业出版社, 2027  </a> <br>
 * <a href="https://xianchaoxiu.github.io/chinese/book/OPT/" class="textlink" target="_blank"> 黎曼流形稀疏优化, 哈尔滨工业大学出版社, 2026 </a> <br>
 
 
