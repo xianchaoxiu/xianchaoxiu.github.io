@@ -19,5 +19,5 @@ share: false
 * 第 8 章 &nbsp;  具身智能典型应用案例 <br>
 
 ### 反馈
-* <a href="../EAI/具身智能导论.pdf" class="textlink" target="_blank"> 作者版本 (详细目录) </a> <br>
 * <a href="https://item.jd.com/15474336.html" class="textlink" target="_blank"> 京东 https://item.jd.com/15474336.html </a>  <br>
+* <a href="https://docs.qq.com/form/page/DTmFxcEFSanJiWW9i" class="textlink" target="_blank">如果您发现任何不妥和错误之处, 请通过此链接反馈 </a> <br>
