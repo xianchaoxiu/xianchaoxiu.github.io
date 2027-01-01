@@ -15,7 +15,6 @@ share: false
 
 * <b>X. Xiu</b>, C. Shen, Y. Zhu, W. Liu, <a href="https://kns.cnki.net/kcms2/article/abstract?v=AmeFknL5qUMJ-1oLGoTfkDh4b2MFnTxrAvvRmiSViw7PFxYEchezshC-HxDswRd6aeYoKpDcWz3fw1Wl0QL1p2I-taOghpEfl-ElIVg-1J9w7KMeRQ4wSXQHFHHhd8oOBJguifXBp4ZjFIX1xjMK6U130AmPdoQEMmDKu5hOKU8=&uniplatform=NZKPT" class="textlink" target="_blank">A Survey of Large Language Models for Vehicle Routing Problems (in Chinese)</a>, Control Theory and Applications, 2026
 
-* <a href="../VLA/具身智能大模型.pdf" class="textlink" target="_blank"> 作者版本 (推荐iPad阅读) </a> <br>
 ### Selected Journals
 
 #### 2027
